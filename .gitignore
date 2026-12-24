@@ -1,0 +1,14 @@
+node_modules
+out
+dist
+dist-electron
+.vite
+*.log
+*.db
+*.db-shm
+*.db-wal
+test-results
+playwright-report
+.env
+.env.local
+*.tsbuildinfo
